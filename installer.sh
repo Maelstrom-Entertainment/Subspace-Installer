@@ -15,7 +15,7 @@ install_package() {
 
 readonly dotenv="github.env"
 readonly branch="main"
-readonly files=(app.sh auth.sh build.sh deploy.sh install.sh project.sh pull.sh restart.sh server.sh)
+readonly files=(app.sh auth.sh build.sh deploy.sh install.sh project.sh pull.sh restart.sh server.sh update.sh)
 readonly repo="Subspace-Scripts"
 
 readonly org="Maelstrom-Entertainment"
